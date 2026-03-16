@@ -23,8 +23,4 @@ A web-based application that uses Machine Learning and Natural Language Processi
 | **ML Models** | Scikit-learn, Pandas, NumPy, TF-IDF  |
 | **Deployment**| Localhost / (Optional: Heroku, Render) |
 
----
-
-## 📁 Project Structure
-
 
